@@ -17,7 +17,7 @@ I'm an Artificial Intelligence & Data Science student passionate about building 
 - 🌱 I’m continuously improving my skills in **AI, Machine Learning and Data Science**
 - 🤝 I’m open to collaborating on **AI, Data Science and Full Stack projects**
 - 💡 I enjoy building projects that combine **technology, AI and real-world problem solving**
-- 🏢 I have also contributed to **ShAids Organisation**
+- 🏢 I have also contributed to **SHAIDS Organisation**
 
 ## 🎓 Education
 
@@ -29,7 +29,6 @@ Artificial Intelligence & Data Science Department
 
 - 🌐 Full Stack Web Development
 - ☕ Java Backend Development
-- 🐍 Python Development
 - 🤖 Artificial Intelligence & Machine Learning
 - 🧠 Model Fine-Tuning
 - 📊 Data Processing & Analysis
@@ -81,11 +80,7 @@ I'm interested in collaborating on:
 - GIS-Based Applications
 - Innovative Hackathon Projects
 
-## 📫 Connect With Me
 
-- 💼 LinkedIn
-- 📸 Instagram
-- 🌐 GitHub
 
 
 
